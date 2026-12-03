@@ -1,4 +1,4 @@
-exo2 serie2
+//exo2 serie2
 import scala.collection.mutable.ArrayBuffer
 import scala.io.Source
 
